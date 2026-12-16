@@ -1,0 +1,2 @@
+numpy
+sentence-transformers   # нужен только для dense-режима (по умолчанию)
